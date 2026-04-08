@@ -1,19 +1,11 @@
 product:
   type: lib
-  platforms: [ jvm, android ]
+  platforms: [ linuxX64 ]
 
-settings@android:
-  junit: junit-4
-
-# WORKAROUND for Android tests. This should really be `test-dependencies`.
-dependencies:
+test-dependencies:
   - de.infix.testBalloon:testBalloon-framework-core:0.8.4-K2.4.0-Beta1
 
 test-settings:
-  jvm:
-    test:
-      extraEnvironment:
-        - TESTBALLOON_INCLUDE_PATTERNS: '*'
   kotlin:
     version: 2.4.0-Beta1
     compilerPlugins:
