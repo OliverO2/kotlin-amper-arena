@@ -1,12 +1,12 @@
 <component name="ProjectRunConfigurationManager">
-  <configuration default="false" name="Test Module shared" type="Amper.Run" show_console_on_std_err="true" show_console_on_std_out="true">
+  <configuration default="false" name="Test usingTestBalloon" type="Amper.Run" show_console_on_std_err="true" show_console_on_std_out="true">
     <option name="command" value="test" />
     <EXTENSION ID="amper.ktor.run">
       <option name="developmentModeEnabled" value="false" />
     </EXTENSION>
     <EXTENSION ID="amper.test.command">
       <modules>
-        <option value="shared" />
+        <option value="usingTestBalloon" />
       </modules>
     </EXTENSION>
     <method v="2" />

@@ -1,0 +1,4 @@
+product:
+  type: lib
+#  platforms: [ jvm, android, linuxX64 ]
+  platforms: [ linuxX64 ]
