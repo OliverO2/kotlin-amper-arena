@@ -27,3 +27,7 @@ val CommonTestBalloonSuite by testSuite {
         test("inner") {}
     }
 }
+
+val CommonTestBalloonSuite2 by testSuite("Common with a name") {
+    test("outer on ${testPlatform.displayName}") {}
+}

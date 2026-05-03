@@ -1,6 +1,6 @@
 product:
   type: lib
-  platforms: [ android ]
+  platforms: [ jvm, linuxX64, android ]
 
 settings@android:
   junit: junit-4
@@ -10,8 +10,8 @@ repositories:
   - https://packages.jetbrains.team/maven/p/kt/bootstrap
 
 # Changing this to `dependencies` makes things work for the Android target.
-test-dependencies:
-  - de.infix.testBalloon:testBalloon-framework-core:0.8.5-dev14-K2.4.0-dev-8449-SNAPSHOT
+dependencies:
+  - de.infix.testBalloon:testBalloon-framework-core:0.8.5-dev21-K2.4.0-Beta2-SNAPSHOT
 
 test-settings:
   jvm:
@@ -19,10 +19,7 @@ test-settings:
       extraEnvironment:
         - TESTBALLOON_INCLUDE_PATTERNS: '*'
   kotlin:
-    version: 2.4.0-Beta1
+    version: 2.4.0-Beta2
     compilerPlugins:
       - id: de.infix.testBalloon
-        # WORKAROUND: `repositories` does not affect compiler plugins, so we use a version published on Maven Central
-        dependency: de.infix.testBalloon:testBalloon-compiler-plugin:0.8.4-K2.4.0-Beta1
-        options:
-          testModuleRegex: '.*'
+        dependency: de.infix.testBalloon:testBalloon-compiler-plugin:0.8.5-dev21-K2.4.0-Beta2-SNAPSHOT
