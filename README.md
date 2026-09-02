@@ -1,6 +1,6 @@
-# kotlin-amper-areana
+# kotlin-toolchain-arena
 
-A testing ground for the Amper build tool.
+A testing ground for the Kotlin Toolchain.
 
 ## How to run TestBalloon examples
 

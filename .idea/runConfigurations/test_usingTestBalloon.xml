@@ -1,9 +1,6 @@
 <component name="ProjectRunConfigurationManager">
-  <configuration default="false" name="Test usingTestBalloon" type="Amper.Run" show_console_on_std_err="true" show_console_on_std_out="true">
+  <configuration default="false" name="test usingTestBalloon" type="Amper.Run">
     <option name="command" value="test" />
-    <EXTENSION ID="amper.ktor.run">
-      <option name="developmentModeEnabled" value="false" />
-    </EXTENSION>
     <EXTENSION ID="amper.test.command">
       <modules>
         <option value="usingTestBalloon" />
